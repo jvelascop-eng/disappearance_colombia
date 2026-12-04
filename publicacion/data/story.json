@@ -1,0 +1,2463 @@
+{
+ "personas": {
+  "total": 8122,
+  "desde": "2026-01-01",
+  "hasta": "2026-09-30",
+  "estado": {
+   "Desaparecido": 4884,
+   "Aparecio vivo": 2991,
+   "Aparecio muerto": 247
+  },
+  "sexo": {
+   "Mujer": 3679,
+   "Hombre": 4443
+  },
+  "piramide": [
+   {
+    "edad": "(00 a 04)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 59
+   },
+   {
+    "edad": "(00 a 04)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 169
+   },
+   {
+    "edad": "(00 a 04)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 140
+   },
+   {
+    "edad": "(00 a 04)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 39
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 2
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 2
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 153
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 43
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 33
+   },
+   {
+    "edad": "(05 a 09)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 130
+   },
+   {
+    "edad": "(10 a 14)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 283
+   },
+   {
+    "edad": "(10 a 14)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 613
+   },
+   {
+    "edad": "(10 a 14)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 1
+   },
+   {
+    "edad": "(10 a 14)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 476
+   },
+   {
+    "edad": "(10 a 14)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 185
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 7
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 1
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 402
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 241
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 663
+   },
+   {
+    "edad": "(15 a 17)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 491
+   },
+   {
+    "edad": "(18 a 19)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 49
+   },
+   {
+    "edad": "(18 a 19)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 86
+   },
+   {
+    "edad": "(18 a 19)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 11
+   },
+   {
+    "edad": "(18 a 19)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 46
+   },
+   {
+    "edad": "(18 a 19)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 53
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 298
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 38
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 4
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 89
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 91
+   },
+   {
+    "edad": "(20 a 24)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 158
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 329
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 163
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 5
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 76
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 23
+   },
+   {
+    "edad": "(25 a 29)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 88
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 138
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 2
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 57
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 50
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 29
+   },
+   {
+    "edad": "(30 a 34)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 299
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 4
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 20
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 199
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 63
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 49
+   },
+   {
+    "edad": "(35 a 39)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 93
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 4
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 26
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 84
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 28
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 164
+   },
+   {
+    "edad": "(40 a 44)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 10
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 112
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 31
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 23
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 3
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 49
+   },
+   {
+    "edad": "(45 a 49)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 11
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 2
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 76
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 31
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 12
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 18
+   },
+   {
+    "edad": "(50 a 54)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 16
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 5
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 36
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 10
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 55
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 14
+   },
+   {
+    "edad": "(55 a 59)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 11
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 18
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 11
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 37
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 9
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 1
+   },
+   {
+    "edad": "(60 a 64)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 61
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 53
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 1
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 22
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 20
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 10
+   },
+   {
+    "edad": "(65 a 69)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 27
+   },
+   {
+    "edad": "(70 a 74)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 13
+   },
+   {
+    "edad": "(70 a 74)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 12
+   },
+   {
+    "edad": "(70 a 74)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 4
+   },
+   {
+    "edad": "(70 a 74)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 48
+   },
+   {
+    "edad": "(70 a 74)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 18
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 2
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 12
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 33
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 5
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 25
+   },
+   {
+    "edad": "(75 a 79)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 6
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Mujer",
+    "estado": "Aparecio vivo",
+    "n": 16
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Mujer",
+    "estado": "Aparecio muerto",
+    "n": 4
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Mujer",
+    "estado": "Desaparecido",
+    "n": 11
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Hombre",
+    "estado": "Aparecio vivo",
+    "n": 33
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Hombre",
+    "estado": "Desaparecido",
+    "n": 32
+   },
+   {
+    "edad": "(80 y más)",
+    "sexo": "Hombre",
+    "estado": "Aparecio muerto",
+    "n": 4
+   }
+  ],
+  "ciclo": [
+   {
+    "ciclo": "(00 a 05) Primera Infancia",
+    "estado": "Aparecio vivo",
+    "n": 106
+   },
+   {
+    "ciclo": "(00 a 05) Primera Infancia",
+    "estado": "Desaparecido",
+    "n": 379
+   },
+   {
+    "ciclo": "(06 a 11) Infancia",
+    "estado": "Desaparecido",
+    "n": 325
+   },
+   {
+    "ciclo": "(06 a 11) Infancia",
+    "estado": "Aparecio muerto",
+    "n": 5
+   },
+   {
+    "ciclo": "(06 a 11) Infancia",
+    "estado": "Aparecio vivo",
+    "n": 114
+   },
+   {
+    "ciclo": "(12 a 17) Adolescencia",
+    "estado": "Aparecio vivo",
+    "n": 1347
+   },
+   {
+    "ciclo": "(12 a 17) Adolescencia",
+    "estado": "Desaparecido",
+    "n": 1849
+   },
+   {
+    "ciclo": "(12 a 17) Adolescencia",
+    "estado": "Aparecio muerto",
+    "n": 8
+   },
+   {
+    "ciclo": "(18 a 28) Juventud",
+    "estado": "Desaparecido",
+    "n": 857
+   },
+   {
+    "ciclo": "(18 a 28) Juventud",
+    "estado": "Aparecio vivo",
+    "n": 557
+   },
+   {
+    "ciclo": "(18 a 28) Juventud",
+    "estado": "Aparecio muerto",
+    "n": 80
+   },
+   {
+    "ciclo": "(29 a 59) Adultez",
+    "estado": "Aparecio vivo",
+    "n": 646
+   },
+   {
+    "ciclo": "(29 a 59) Adultez",
+    "estado": "Desaparecido",
+    "n": 1187
+   },
+   {
+    "ciclo": "(29 a 59) Adultez",
+    "estado": "Aparecio muerto",
+    "n": 114
+   },
+   {
+    "ciclo": "(Más de 60) Adulto Mayor",
+    "estado": "Aparecio vivo",
+    "n": 221
+   },
+   {
+    "ciclo": "(Más de 60) Adulto Mayor",
+    "estado": "Desaparecido",
+    "n": 287
+   },
+   {
+    "ciclo": "(Más de 60) Adulto Mayor",
+    "estado": "Aparecio muerto",
+    "n": 40
+   }
+  ]
+ },
+ "verificacion": {
+  "ninas_ene_sep": {
+   "y2025": 972,
+   "y2026": 2670
+  },
+  "ninas_ene_abr": {
+   "y2025": 420,
+   "y2026": 475
+  },
+  "ninas_may_sep": {
+   "y2025": 552,
+   "y2026": 2195
+  },
+  "bogota_menores_ene_ago": {
+   "y2025": 529,
+   "y2026": 1024
+  },
+  "ninas_mes": [
+   {
+    "anio": 2025,
+    "mes": 1,
+    "n": 114
+   },
+   {
+    "anio": 2025,
+    "mes": 2,
+    "n": 85
+   },
+   {
+    "anio": 2025,
+    "mes": 3,
+    "n": 135
+   },
+   {
+    "anio": 2025,
+    "mes": 4,
+    "n": 86
+   },
+   {
+    "anio": 2025,
+    "mes": 5,
+    "n": 112
+   },
+   {
+    "anio": 2025,
+    "mes": 6,
+    "n": 98
+   },
+   {
+    "anio": 2025,
+    "mes": 7,
+    "n": 111
+   },
+   {
+    "anio": 2025,
+    "mes": 8,
+    "n": 111
+   },
+   {
+    "anio": 2025,
+    "mes": 9,
+    "n": 120
+   },
+   {
+    "anio": 2026,
+    "mes": 1,
+    "n": 109
+   },
+   {
+    "anio": 2026,
+    "mes": 2,
+    "n": 94
+   },
+   {
+    "anio": 2026,
+    "mes": 3,
+    "n": 114
+   },
+   {
+    "anio": 2026,
+    "mes": 4,
+    "n": 158
+   },
+   {
+    "anio": 2026,
+    "mes": 5,
+    "n": 256
+   },
+   {
+    "anio": 2026,
+    "mes": 6,
+    "n": 437
+   },
+   {
+    "anio": 2026,
+    "mes": 7,
+    "n": 475
+   },
+   {
+    "anio": 2026,
+    "mes": 8,
+    "n": 511
+   },
+   {
+    "anio": 2026,
+    "mes": 9,
+    "n": 516
+   }
+  ],
+  "ninas_entidad": [
+   {
+    "ent": "ICBF",
+    "y2025": 26,
+    "y2026": 1019
+   },
+   {
+    "ent": "Fiscalía (FGN)",
+    "y2025": 70,
+    "y2026": 954
+   },
+   {
+    "ent": "Medicina Legal",
+    "y2025": 475,
+    "y2026": 309
+   },
+   {
+    "ent": "Fiscalía – CTI",
+    "y2025": 305,
+    "y2026": 170
+   },
+   {
+    "ent": "Policía Nacional",
+    "y2025": 70,
+    "y2026": 141
+   },
+   {
+    "ent": "Fiscalía – DDHH y DIH",
+    "y2025": 12,
+    "y2026": 53
+   },
+   {
+    "ent": "Centro de Identificación Humana",
+    "y2025": 7,
+    "y2026": 17
+   },
+   {
+    "ent": "Comisión de Búsqueda",
+    "y2025": 2,
+    "y2026": 3
+   },
+   {
+    "ent": "Personería",
+    "y2025": 5,
+    "y2026": 2
+   },
+   {
+    "ent": "Unidad de Búsqueda (UBPD)",
+    "y2025": 0,
+    "y2026": 2
+   }
+  ]
+ },
+ "meta": {
+  "fuente": "Datos Abiertos Colombia · Desaparecidos en Colombia (8hqm-7fdt)",
+  "registros": 215058,
+  "ultimo_dato": "2026-09-30",
+  "corte_alerta_rosa": "2026-04-29",
+  "entidades_en_registro": 13,
+  "dias_pre": 849,
+  "dias_post": 155
+ },
+ "kpi": {
+  "mensual_pre": 525.1,
+  "mensual_post": 1187.1,
+  "variacion_pct": 126.0,
+  "otras_pre": 450.5,
+  "otras_post": 352.5,
+  "otras_var_pct": -21.8,
+  "foco_pre_mes": 6.0,
+  "foco_post_mes": 185.8,
+  "foco_post_n": 946,
+  "post_n": 6045
+ },
+ "anual": [
+  {
+   "anio": 1930,
+   "n": 1
+  },
+  {
+   "anio": 1937,
+   "n": 1
+  },
+  {
+   "anio": 1938,
+   "n": 1
+  },
+  {
+   "anio": 1943,
+   "n": 1
+  },
+  {
+   "anio": 1945,
+   "n": 2
+  },
+  {
+   "anio": 1947,
+   "n": 2
+  },
+  {
+   "anio": 1948,
+   "n": 1
+  },
+  {
+   "anio": 1949,
+   "n": 4
+  },
+  {
+   "anio": 1950,
+   "n": 3
+  },
+  {
+   "anio": 1951,
+   "n": 4
+  },
+  {
+   "anio": 1952,
+   "n": 7
+  },
+  {
+   "anio": 1953,
+   "n": 2
+  },
+  {
+   "anio": 1954,
+   "n": 3
+  },
+  {
+   "anio": 1955,
+   "n": 9
+  },
+  {
+   "anio": 1956,
+   "n": 23
+  },
+  {
+   "anio": 1957,
+   "n": 8
+  },
+  {
+   "anio": 1958,
+   "n": 11
+  },
+  {
+   "anio": 1959,
+   "n": 9
+  },
+  {
+   "anio": 1960,
+   "n": 16
+  },
+  {
+   "anio": 1961,
+   "n": 17
+  },
+  {
+   "anio": 1962,
+   "n": 15
+  },
+  {
+   "anio": 1963,
+   "n": 18
+  },
+  {
+   "anio": 1964,
+   "n": 14
+  },
+  {
+   "anio": 1965,
+   "n": 22
+  },
+  {
+   "anio": 1966,
+   "n": 26
+  },
+  {
+   "anio": 1967,
+   "n": 23
+  },
+  {
+   "anio": 1968,
+   "n": 34
+  },
+  {
+   "anio": 1969,
+   "n": 24
+  },
+  {
+   "anio": 1970,
+   "n": 52
+  },
+  {
+   "anio": 1971,
+   "n": 27
+  },
+  {
+   "anio": 1972,
+   "n": 40
+  },
+  {
+   "anio": 1973,
+   "n": 52
+  },
+  {
+   "anio": 1974,
+   "n": 72
+  },
+  {
+   "anio": 1975,
+   "n": 93
+  },
+  {
+   "anio": 1976,
+   "n": 83
+  },
+  {
+   "anio": 1977,
+   "n": 109
+  },
+  {
+   "anio": 1978,
+   "n": 118
+  },
+  {
+   "anio": 1979,
+   "n": 155
+  },
+  {
+   "anio": 1980,
+   "n": 289
+  },
+  {
+   "anio": 1981,
+   "n": 306
+  },
+  {
+   "anio": 1982,
+   "n": 441
+  },
+  {
+   "anio": 1983,
+   "n": 403
+  },
+  {
+   "anio": 1984,
+   "n": 524
+  },
+  {
+   "anio": 1985,
+   "n": 1247
+  },
+  {
+   "anio": 1986,
+   "n": 1043
+  },
+  {
+   "anio": 1987,
+   "n": 1142
+  },
+  {
+   "anio": 1988,
+   "n": 1293
+  },
+  {
+   "anio": 1989,
+   "n": 1326
+  },
+  {
+   "anio": 1990,
+   "n": 1537
+  },
+  {
+   "anio": 1991,
+   "n": 1387
+  },
+  {
+   "anio": 1992,
+   "n": 1527
+  },
+  {
+   "anio": 1993,
+   "n": 1500
+  },
+  {
+   "anio": 1994,
+   "n": 1759
+  },
+  {
+   "anio": 1995,
+   "n": 2174
+  },
+  {
+   "anio": 1996,
+   "n": 2538
+  },
+  {
+   "anio": 1997,
+   "n": 3118
+  },
+  {
+   "anio": 1998,
+   "n": 3482
+  },
+  {
+   "anio": 1999,
+   "n": 4118
+  },
+  {
+   "anio": 2000,
+   "n": 5818
+  },
+  {
+   "anio": 2001,
+   "n": 5742
+  },
+  {
+   "anio": 2002,
+   "n": 7426
+  },
+  {
+   "anio": 2003,
+   "n": 6005
+  },
+  {
+   "anio": 2004,
+   "n": 4932
+  },
+  {
+   "anio": 2005,
+   "n": 3964
+  },
+  {
+   "anio": 2006,
+   "n": 3336
+  },
+  {
+   "anio": 2007,
+   "n": 7120
+  },
+  {
+   "anio": 2008,
+   "n": 6368
+  },
+  {
+   "anio": 2009,
+   "n": 7275
+  },
+  {
+   "anio": 2010,
+   "n": 8034
+  },
+  {
+   "anio": 2011,
+   "n": 8535
+  },
+  {
+   "anio": 2012,
+   "n": 8463
+  },
+  {
+   "anio": 2013,
+   "n": 8180
+  },
+  {
+   "anio": 2014,
+   "n": 7834
+  },
+  {
+   "anio": 2015,
+   "n": 7948
+  },
+  {
+   "anio": 2016,
+   "n": 7422
+  },
+  {
+   "anio": 2017,
+   "n": 7224
+  },
+  {
+   "anio": 2018,
+   "n": 7039
+  },
+  {
+   "anio": 2019,
+   "n": 7290
+  },
+  {
+   "anio": 2020,
+   "n": 5287
+  },
+  {
+   "anio": 2021,
+   "n": 6971
+  },
+  {
+   "anio": 2022,
+   "n": 7082
+  },
+  {
+   "anio": 2023,
+   "n": 6689
+  },
+  {
+   "anio": 2024,
+   "n": 6518
+  },
+  {
+   "anio": 2025,
+   "n": 6053
+  },
+  {
+   "anio": 2026,
+   "n": 8122
+  }
+ ],
+ "mensual": [
+  {
+   "mes": "2024-01-01",
+   "total": 541,
+   "fgn": 70,
+   "icbf": 0,
+   "foco": 3,
+   "ninas": 112,
+   "resto": 471
+  },
+  {
+   "mes": "2024-02-01",
+   "total": 507,
+   "fgn": 73,
+   "icbf": 0,
+   "foco": 0,
+   "ninas": 106,
+   "resto": 434
+  },
+  {
+   "mes": "2024-03-01",
+   "total": 568,
+   "fgn": 70,
+   "icbf": 0,
+   "foco": 0,
+   "ninas": 103,
+   "resto": 498
+  },
+  {
+   "mes": "2024-04-01",
+   "total": 563,
+   "fgn": 68,
+   "icbf": 0,
+   "foco": 2,
+   "ninas": 124,
+   "resto": 495
+  },
+  {
+   "mes": "2024-05-01",
+   "total": 568,
+   "fgn": 64,
+   "icbf": 0,
+   "foco": 1,
+   "ninas": 118,
+   "resto": 504
+  },
+  {
+   "mes": "2024-06-01",
+   "total": 507,
+   "fgn": 60,
+   "icbf": 1,
+   "foco": 1,
+   "ninas": 93,
+   "resto": 446
+  },
+  {
+   "mes": "2024-07-01",
+   "total": 535,
+   "fgn": 55,
+   "icbf": 2,
+   "foco": 1,
+   "ninas": 99,
+   "resto": 478
+  },
+  {
+   "mes": "2024-08-01",
+   "total": 526,
+   "fgn": 69,
+   "icbf": 6,
+   "foco": 6,
+   "ninas": 111,
+   "resto": 451
+  },
+  {
+   "mes": "2024-09-01",
+   "total": 607,
+   "fgn": 90,
+   "icbf": 3,
+   "foco": 4,
+   "ninas": 136,
+   "resto": 514
+  },
+  {
+   "mes": "2024-10-01",
+   "total": 601,
+   "fgn": 52,
+   "icbf": 0,
+   "foco": 2,
+   "ninas": 127,
+   "resto": 549
+  },
+  {
+   "mes": "2024-11-01",
+   "total": 505,
+   "fgn": 50,
+   "icbf": 0,
+   "foco": 0,
+   "ninas": 118,
+   "resto": 455
+  },
+  {
+   "mes": "2024-12-01",
+   "total": 490,
+   "fgn": 46,
+   "icbf": 3,
+   "foco": 3,
+   "ninas": 95,
+   "resto": 441
+  },
+  {
+   "mes": "2025-01-01",
+   "total": 505,
+   "fgn": 36,
+   "icbf": 2,
+   "foco": 3,
+   "ninas": 114,
+   "resto": 467
+  },
+  {
+   "mes": "2025-02-01",
+   "total": 452,
+   "fgn": 32,
+   "icbf": 2,
+   "foco": 4,
+   "ninas": 85,
+   "resto": 418
+  },
+  {
+   "mes": "2025-03-01",
+   "total": 561,
+   "fgn": 40,
+   "icbf": 3,
+   "foco": 2,
+   "ninas": 135,
+   "resto": 518
+  },
+  {
+   "mes": "2025-04-01",
+   "total": 469,
+   "fgn": 51,
+   "icbf": 2,
+   "foco": 2,
+   "ninas": 86,
+   "resto": 416
+  },
+  {
+   "mes": "2025-05-01",
+   "total": 517,
+   "fgn": 54,
+   "icbf": 1,
+   "foco": 6,
+   "ninas": 112,
+   "resto": 462
+  },
+  {
+   "mes": "2025-06-01",
+   "total": 457,
+   "fgn": 53,
+   "icbf": 5,
+   "foco": 3,
+   "ninas": 98,
+   "resto": 399
+  },
+  {
+   "mes": "2025-07-01",
+   "total": 490,
+   "fgn": 52,
+   "icbf": 5,
+   "foco": 7,
+   "ninas": 111,
+   "resto": 433
+  },
+  {
+   "mes": "2025-08-01",
+   "total": 539,
+   "fgn": 59,
+   "icbf": 13,
+   "foco": 12,
+   "ninas": 111,
+   "resto": 467
+  },
+  {
+   "mes": "2025-09-01",
+   "total": 520,
+   "fgn": 70,
+   "icbf": 6,
+   "foco": 7,
+   "ninas": 120,
+   "resto": 444
+  },
+  {
+   "mes": "2025-10-01",
+   "total": 523,
+   "fgn": 63,
+   "icbf": 2,
+   "foco": 8,
+   "ninas": 125,
+   "resto": 458
+  },
+  {
+   "mes": "2025-11-01",
+   "total": 475,
+   "fgn": 67,
+   "icbf": 4,
+   "foco": 14,
+   "ninas": 109,
+   "resto": 404
+  },
+  {
+   "mes": "2025-12-01",
+   "total": 545,
+   "fgn": 97,
+   "icbf": 19,
+   "foco": 14,
+   "ninas": 111,
+   "resto": 429
+  },
+  {
+   "mes": "2026-01-01",
+   "total": 506,
+   "fgn": 94,
+   "icbf": 21,
+   "foco": 13,
+   "ninas": 109,
+   "resto": 391
+  },
+  {
+   "mes": "2026-02-01",
+   "total": 477,
+   "fgn": 104,
+   "icbf": 8,
+   "foco": 10,
+   "ninas": 94,
+   "resto": 365
+  },
+  {
+   "mes": "2026-03-01",
+   "total": 520,
+   "fgn": 132,
+   "icbf": 3,
+   "foco": 12,
+   "ninas": 114,
+   "resto": 385
+  },
+  {
+   "mes": "2026-04-01",
+   "total": 633,
+   "fgn": 210,
+   "icbf": 22,
+   "foco": 28,
+   "ninas": 158,
+   "resto": 401
+  },
+  {
+   "mes": "2026-05-01",
+   "total": 914,
+   "fgn": 491,
+   "icbf": 36,
+   "foco": 66,
+   "ninas": 256,
+   "resto": 387
+  },
+  {
+   "mes": "2026-06-01",
+   "total": 1282,
+   "fgn": 535,
+   "icbf": 377,
+   "foco": 190,
+   "ninas": 437,
+   "resto": 370
+  },
+  {
+   "mes": "2026-07-01",
+   "total": 1203,
+   "fgn": 515,
+   "icbf": 376,
+   "foco": 207,
+   "ninas": 475,
+   "resto": 312
+  },
+  {
+   "mes": "2026-08-01",
+   "total": 1339,
+   "fgn": 510,
+   "icbf": 425,
+   "foco": 228,
+   "ninas": 511,
+   "resto": 404
+  },
+  {
+   "mes": "2026-09-01",
+   "total": 1248,
+   "fgn": 555,
+   "icbf": 399,
+   "foco": 253,
+   "ninas": 516,
+   "resto": 294
+  }
+ ],
+ "entidades": [
+  {
+   "ent": "Fiscalía (FGN)",
+   "pre": 1951,
+   "post": 2636,
+   "mes_pre": 69.9,
+   "mes_post": 517.6
+  },
+  {
+   "ent": "ICBF",
+   "pre": 132,
+   "post": 1614,
+   "mes_pre": 4.7,
+   "mes_post": 316.9
+  },
+  {
+   "ent": "Medicina Legal",
+   "pre": 6955,
+   "post": 841,
+   "mes_pre": 249.3,
+   "mes_post": 165.1
+  },
+  {
+   "ent": "Policía Nacional",
+   "pre": 1252,
+   "post": 433,
+   "mes_pre": 44.9,
+   "mes_post": 85.0
+  },
+  {
+   "ent": "Fiscalía – CTI",
+   "pre": 3900,
+   "post": 339,
+   "mes_pre": 139.8,
+   "mes_post": 66.6
+  },
+  {
+   "ent": "Fiscalía – DDHH y DIH",
+   "pre": 139,
+   "post": 112,
+   "mes_pre": 5.0,
+   "mes_post": 22.0
+  },
+  {
+   "ent": "Centro de Identificación Humana",
+   "pre": 142,
+   "post": 51,
+   "mes_pre": 5.1,
+   "mes_post": 10.0
+  },
+  {
+   "ent": "Personería",
+   "pre": 64,
+   "post": 12,
+   "mes_pre": 2.3,
+   "mes_post": 2.4
+  },
+  {
+   "ent": "Comisión de Búsqueda",
+   "pre": 75,
+   "post": 3,
+   "mes_pre": 2.7,
+   "mes_post": 0.6
+  },
+  {
+   "ent": "Unidad de Búsqueda (UBPD)",
+   "pre": 20,
+   "post": 3,
+   "mes_pre": 0.7,
+   "mes_post": 0.6
+  },
+  {
+   "ent": "Fiscalía – Justicia y Paz",
+   "pre": 15,
+   "post": 1,
+   "mes_pre": 0.5,
+   "mes_post": 0.2
+  },
+  {
+   "ent": "MinSalud",
+   "pre": 1,
+   "post": 0,
+   "mes_pre": 0.0,
+   "mes_post": 0.0
+  },
+  {
+   "ent": "Fiscalía – Desap. Forzada",
+   "pre": 2,
+   "post": 0,
+   "mes_pre": 0.1,
+   "mes_post": 0.0
+  }
+ ],
+ "perfiles": {
+  "mujer": {
+   "pre": {
+    "Mujer": 35.7
+   },
+   "post": {
+    "Mujer": 48.7
+   }
+  },
+  "menor": {
+   "pre": {
+    "a) Menores de Edad (<18 años)": 32.2
+   },
+   "post": {
+    "a) Menores de Edad (<18 años)": 56.8
+   }
+  },
+  "sin_escolaridad": {
+   "pre": {
+    "Sin escolaridad": 6.9
+   },
+   "post": {
+    "Sin escolaridad": 31.3
+   }
+  },
+  "desaparecido": {
+   "pre": {
+    "Desaparecido": 53.5
+   },
+   "post": {
+    "Desaparecido": 61.0
+   }
+  }
+ },
+ "heatmap": {
+  "columnas": [
+   "Fiscalía (FGN)",
+   "ICBF",
+   "Medicina Legal",
+   "Fiscalía – CTI",
+   "Policía Nacional",
+   "Otras"
+  ],
+  "filas": [
+   "Hora del hecho",
+   "Localidad / comuna fuera de Bogotá",
+   "Localidad en Bogotá",
+   "UPZ / barrio / cuadrante",
+   "Clasificación del hecho",
+   "Escolaridad: «Sin información»",
+   "Escolaridad: «Sin escolaridad»",
+   "Identidad de género",
+   "Pertenencia grupal",
+   "Zona urbana / rural",
+   "País de nacimiento"
+  ],
+  "celdas": [
+   {
+    "campo": "Hora del hecho",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Hora del hecho",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Hora del hecho",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Hora del hecho",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Hora del hecho",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Hora del hecho",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 100.0,
+    "nota": "Todas las fechas vienen a las 00:00: no hay hora real"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "Fiscalía (FGN)",
+    "n": 1815,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "ICBF",
+    "n": 1224,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "Medicina Legal",
+    "n": 233,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "Fiscalía – CTI",
+    "n": 328,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "Policía Nacional",
+    "n": 411,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad / comuna fuera de Bogotá",
+    "entidad": "Otras",
+    "n": 159,
+    "pct": 100.0,
+    "nota": "El campo intraurbano solo existe para Bogotá"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "Fiscalía (FGN)",
+    "n": 821,
+    "pct": 10.6,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "ICBF",
+    "n": 390,
+    "pct": 6.9,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "Medicina Legal",
+    "n": 608,
+    "pct": 3.0,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "Fiscalía – CTI",
+    "n": 11,
+    "pct": 0.0,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "Policía Nacional",
+    "n": 22,
+    "pct": 0.0,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "Localidad en Bogotá",
+    "entidad": "Otras",
+    "n": 23,
+    "pct": 13.0,
+    "nota": "Casos de Bogotá sin localidad"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "UPZ / barrio / cuadrante",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 100.0,
+    "nota": "El campo no existe en el registro"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 96.7,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 95.8,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 91.8,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 85.5,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 93.1,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Clasificación del hecho",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 96.2,
+    "nota": "Sin saber si es forzada, trata, reclutamiento…"
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 49.1,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 51.7,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 9.9,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 30.7,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 15.0,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin información»",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 14.8,
+    "nota": ""
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 31.4,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 46.5,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 6.7,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 13.6,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 29.6,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Escolaridad: «Sin escolaridad»",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 46.7,
+    "nota": "Posible valor por defecto del formulario"
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 96.1,
+    "nota": ""
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 78.4,
+    "nota": ""
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 98.2,
+    "nota": ""
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 99.1,
+    "nota": ""
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 98.8,
+    "nota": ""
+   },
+   {
+    "campo": "Identidad de género",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 98.4,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 47.5,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 78.1,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 5.0,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 24.8,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 13.9,
+    "nota": ""
+   },
+   {
+    "campo": "Pertenencia grupal",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 51.1,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 24.7,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 18.2,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 1.0,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 1.8,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 3.2,
+    "nota": ""
+   },
+   {
+    "campo": "Zona urbana / rural",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 5.5,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "Fiscalía (FGN)",
+    "n": 2636,
+    "pct": 1.4,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "ICBF",
+    "n": 1614,
+    "pct": 2.2,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "Medicina Legal",
+    "n": 841,
+    "pct": 0.0,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "Fiscalía – CTI",
+    "n": 339,
+    "pct": 0.3,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "Policía Nacional",
+    "n": 433,
+    "pct": 0.2,
+    "nota": ""
+   },
+   {
+    "campo": "País de nacimiento",
+    "entidad": "Otras",
+    "n": 182,
+    "pct": 0.5,
+    "nota": ""
+   }
+  ]
+ },
+ "anomalias": {
+  "fecha_corrupta": 125,
+  "hora_cero": 214933,
+  "hora_cero_pct": 100.0,
+  "dia1_obs": 2489,
+  "dia1_esperado": 1535,
+  "bogota_total": 61893,
+  "bogota_sin_localidad": 6844,
+  "dup_grupos": 197,
+  "dup_registros": 432,
+  "dane_nulo": 1782
+ },
+ "sankey": [
+  {
+   "source": "Judicial · SPOA",
+   "target": "Fiscalía (FGN)",
+   "value": 2636
+  },
+  {
+   "source": "Forense · SIRDEC",
+   "target": "Medicina Legal",
+   "value": 841
+  },
+  {
+   "source": "Judicial · SPOA",
+   "target": "Fiscalía – DDHH y DIH",
+   "value": 112
+  },
+  {
+   "source": "Protección · SIM",
+   "target": "ICBF",
+   "value": 1614
+  },
+  {
+   "source": "Policía",
+   "target": "Policía Nacional",
+   "value": 433
+  },
+  {
+   "source": "Judicial · SPOA",
+   "target": "Fiscalía – Justicia y Paz",
+   "value": 1
+  },
+  {
+   "source": "Judicial · SPOA",
+   "target": "Fiscalía – CTI",
+   "value": 339
+  },
+  {
+   "source": "Búsqueda humanitaria",
+   "target": "Comisión de Búsqueda",
+   "value": 3
+  },
+  {
+   "source": "Forense · SIRDEC",
+   "target": "Centro de Identificación Humana",
+   "value": 51
+  },
+  {
+   "source": "Búsqueda humanitaria",
+   "target": "Unidad de Búsqueda (UBPD)",
+   "value": 3
+  },
+  {
+   "source": "Ministerio Público",
+   "target": "Personería",
+   "value": 12
+  },
+  {
+   "source": "ICBF",
+   "target": "Aparecio vivo",
+   "value": 205
+  },
+  {
+   "source": "Medicina Legal",
+   "target": "Desaparecido",
+   "value": 437
+  },
+  {
+   "source": "Policía Nacional",
+   "target": "Desaparecido",
+   "value": 211
+  },
+  {
+   "source": "Medicina Legal",
+   "target": "Aparecio muerto",
+   "value": 61
+  },
+  {
+   "source": "Centro de Identificación Humana",
+   "target": "Desaparecido",
+   "value": 29
+  },
+  {
+   "source": "Centro de Identificación Humana",
+   "target": "Aparecio vivo",
+   "value": 21
+  },
+  {
+   "source": "Fiscalía – DDHH y DIH",
+   "target": "Aparecio vivo",
+   "value": 51
+  },
+  {
+   "source": "Medicina Legal",
+   "target": "Aparecio vivo",
+   "value": 343
+  },
+  {
+   "source": "Fiscalía – CTI",
+   "target": "Aparecio muerto",
+   "value": 22
+  },
+  {
+   "source": "ICBF",
+   "target": "Desaparecido",
+   "value": 1408
+  },
+  {
+   "source": "Policía Nacional",
+   "target": "Aparecio muerto",
+   "value": 15
+  },
+  {
+   "source": "Fiscalía (FGN)",
+   "target": "Desaparecido",
+   "value": 1344
+  },
+  {
+   "source": "Fiscalía (FGN)",
+   "target": "Aparecio vivo",
+   "value": 1236
+  },
+  {
+   "source": "Policía Nacional",
+   "target": "Aparecio vivo",
+   "value": 207
+  },
+  {
+   "source": "Fiscalía (FGN)",
+   "target": "Aparecio muerto",
+   "value": 56
+  },
+  {
+   "source": "Fiscalía – DDHH y DIH",
+   "target": "Desaparecido",
+   "value": 57
+  },
+  {
+   "source": "Fiscalía – DDHH y DIH",
+   "target": "Aparecio muerto",
+   "value": 4
+  },
+  {
+   "source": "Fiscalía – CTI",
+   "target": "Desaparecido",
+   "value": 183
+  },
+  {
+   "source": "Fiscalía – CTI",
+   "target": "Aparecio vivo",
+   "value": 134
+  },
+  {
+   "source": "Centro de Identificación Humana",
+   "target": "Aparecio muerto",
+   "value": 1
+  },
+  {
+   "source": "Fiscalía – Justicia y Paz",
+   "target": "Desaparecido",
+   "value": 1
+  },
+  {
+   "source": "ICBF",
+   "target": "Aparecio muerto",
+   "value": 1
+  },
+  {
+   "source": "Comisión de Búsqueda",
+   "target": "Desaparecido",
+   "value": 3
+  },
+  {
+   "source": "Personería",
+   "target": "Aparecio vivo",
+   "value": 2
+  },
+  {
+   "source": "Personería",
+   "target": "Desaparecido",
+   "value": 10
+  },
+  {
+   "source": "Unidad de Búsqueda (UBPD)",
+   "target": "Desaparecido",
+   "value": 3
+  }
+ ],
+ "desaparecido_por_entidad": [
+  {
+   "ent": "Fiscalía (FGN)",
+   "pct": 51.0,
+   "n": 2636
+  },
+  {
+   "ent": "ICBF",
+   "pct": 87.2,
+   "n": 1614
+  },
+  {
+   "ent": "Medicina Legal",
+   "pct": 52.0,
+   "n": 841
+  },
+  {
+   "ent": "Policía Nacional",
+   "pct": 48.7,
+   "n": 433
+  },
+  {
+   "ent": "Fiscalía – CTI",
+   "pct": 54.0,
+   "n": 339
+  },
+  {
+   "ent": "Fiscalía – DDHH y DIH",
+   "pct": 50.9,
+   "n": 112
+  },
+  {
+   "ent": "Centro de Identificación Humana",
+   "pct": 56.9,
+   "n": 51
+  },
+  {
+   "ent": "Personería",
+   "pct": 83.3,
+   "n": 12
+  },
+  {
+   "ent": "Unidad de Búsqueda (UBPD)",
+   "pct": 100.0,
+   "n": 3
+  },
+  {
+   "ent": "Comisión de Búsqueda",
+   "pct": 100.0,
+   "n": 3
+  },
+  {
+   "ent": "Fiscalía – Justicia y Paz",
+   "pct": 100.0,
+   "n": 1
+  }
+ ],
+ "foco": {
+  "edad": [
+   {
+    "g": "(00 a 04)",
+    "n": 135
+   },
+   {
+    "g": "(05 a 09)",
+    "n": 106
+   },
+   {
+    "g": "(10 a 14)",
+    "n": 344
+   },
+   {
+    "g": "(15 a 17)",
+    "n": 361
+   }
+  ],
+  "depto": [
+   {
+    "d": "Antioquia",
+    "n": 178
+   },
+   {
+    "d": "Cundinamarca",
+    "n": 120
+   },
+   {
+    "d": "Valle Del Cauca",
+    "n": 95
+   },
+   {
+    "d": "Meta",
+    "n": 64
+   },
+   {
+    "d": "Santander",
+    "n": 52
+   },
+   {
+    "d": "Bolívar",
+    "n": 44
+   }
+  ]
+ }
+}

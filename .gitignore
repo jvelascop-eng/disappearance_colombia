@@ -1,0 +1,18 @@
+# Datos crudos (se descargan con src/extraer_datos.py; el CSV pesa >100 MB)
+datos/
+
+# Credenciales
+.env
+
+# Entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vercel/
+
+# Archivos ajenos a este proyecto
+geo/
+notes.txt
+*.xlsx
+*.kmz

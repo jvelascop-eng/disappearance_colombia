@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>En Colombia no hay más desaparecidos: son más visibles · Alerta Rosa 2026</title>
+  <meta name="description" content="Historia de datos: por qué el salto de 2026 en los registros de desaparición en Colombia refleja la entrada de la Alerta Rosa y no un aumento de los hechos, y qué rigor hace falta en el manejo de la información.">
+  <meta property="og:title" content="¿Por qué aumentaron los desaparecidos en Colombia?">
+  <meta property="og:description" content="Los titulares dijeron +197 %. Fui a los datos públicos: antes de mayo de 2026 el aumento era del 13 %; después, del 298 %. ¿Qué pasó en mayo?">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_CO">
+  <!-- Al tener el dominio de Vercel, cambiar por la URL absoluta: https://<dominio>/og-image.png -->
+  <meta property="og:image" content="/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="¿Por qué aumentaron los desaparecidos en Colombia? Niñas y adolescentes registradas, 2026 frente a 2025: enero a abril +13 %, mayo a septiembre +298 %.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="¿Por qué aumentaron los desaparecidos en Colombia?">
+  <meta name="twitter:description" content="Los titulares dijeron +197 %. Fui a los datos públicos: antes de mayo de 2026 el aumento era del 13 %; después, del 298 %. ¿Qué pasó en mayo?">
+  <meta name="twitter:image" content="/og-image.png">
+  <meta name="author" content="Juan Sebastián Velasco">
+  <meta property="article:author" content="https://www.linkedin.com/in/juan-sebastian-velasco-p">
+  <meta name="theme-color" content="#f6f4f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c2185b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  <nav class="scene-nav" aria-label="Secciones">
+    <a href="#inicio" aria-label="Inicio"></a>
+    <a href="#titular" aria-label="Por qué este análisis"></a>
+    <a href="#personas" aria-label="Las personas detrás de las cifras"></a>
+    <a href="#quiebre" aria-label="El quiebre de mayo"></a>
+    <a href="#ventanilla" aria-label="Las cifras cambiaron de ventanilla"></a>
+    <a href="#tres-horas" aria-label="La promesa de las 3 horas"></a>
+    <a href="#calidad" aria-label="Calidad de los datos"></a>
+    <a href="#silos" aria-label="El laberinto de los silos"></a>
+    <a href="#compromisos" aria-label="Lo anunciado frente a lo verificable"></a>
+    <a href="#propuesta" aria-label="La propuesta técnica"></a>
+    <a href="#conclusiones" aria-label="Conclusiones"></a>
+    <a href="#fuentes" aria-label="Fuentes y transparencia"></a>
+  </nav>
+
+  <!-- PORTADA -->
+  <header class="hero" id="inicio" data-scene>
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <span class="kicker">Alerta Rosa · Colombia 2024 – 2026</span>
+      <h1>No hay más desaparecidos.<br><em>Son más visibles.</em></h1>
+      <p class="lead">Desde mayo de 2026 el registro oficial de personas desaparecidas en Colombia se duplicó. Los datos no muestran una ola de violencia nueva: muestran un sistema que empezó a escuchar, que todavía no escucha del todo bien y que no sabe qué hacer con lo que oye.</p>
+      <p class="byline">Por <a href="https://www.linkedin.com/in/juan-sebastian-velasco-p" target="_blank" rel="noopener author">Juan Sebastián Velasco</a> · Diciembre de 2026</p>
+      <p class="memoria">Detrás de cada punto hay una persona, menor o mayor de edad, una familia y una búsqueda que no puede esperar.</p>
+      <div class="hero-stats">
+        <div><b data-k="kpi.mensual_pre" data-fmt="int">525</b><span>registros al mes<br>ene 2024 – abr 2026</span></div>
+        <div><b class="hl-rosa" data-k="kpi.mensual_post" data-fmt="int">1.187</b><span>registros al mes<br>desde el 29 abr 2026</span></div>
+        <div><b data-k="kpi.variacion_pct" data-fmt="pct+">+126&nbsp;%</b><span>variación del<br>promedio mensual</span></div>
+      </div>
+      <p class="disclosure-mini">Visualización desarrollada con apoyo de inteligencia artificial · El análisis y los insights partieron del control, la decisión y la supervisión humana · <a href="#fuentes">Fuentes y transparencia</a></p>
+      <div class="scroll-cue">Desliza</div>
+    </div>
+  </header>
+
+  <!-- POR QUÉ ESTE ANÁLISIS -->
+  <section class="titular" id="titular" data-scene>
+    <div class="scene-num">Por qué este análisis</div>
+    <h2>Desde noviembre de 2026, los titulares hablaron de un aumento del 197&nbsp;%</h2>
+    <p class="intro">Es un tema duro y sensible para el país y para muchas familias, y varios medios de comunicación, presuntamente «rigurosos», repetían la misma cifra. Este fenómeno me generó intriga, así que fui a las fuentes para analizar los datos. Todo partió de una pregunta: <strong>¿de verdad aumentaron las desapariciones en Colombia?</strong></p>
+
+    <div class="news">
+      <article class="news-card">
+        <div class="news-meta">Agencia de Periodismo Investigativo (API) · 25 nov 2026</div>
+        <h3><a href="https://www.agenciapi.co/noticia/de-memoria/desapariciones-de-ninas-y-adolescentes-en-colombia-aumentaron-un-197-en-2026" target="_blank" rel="noopener">«Desapariciones de niñas y adolescentes en Colombia aumentaron un 197&nbsp;% en 2026»</a></h3>
+        <p><b>2.634</b> niñas y adolescentes reportadas entre enero y septiembre de 2026, frente a <b>887</b> en el mismo periodo de 2025. Cifras atribuidas a Medicina Legal.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta">Crónica del Quindío (EFE) · 25 nov 2026</div>
+        <h3><a href="https://cronicadelquindio.com/actualidad/colombia/colombia-registra-2-634-ninas-desaparecidas-en-2026-un-aumento-del-197/" target="_blank" rel="noopener">«Colombia registra 2.634 niñas desaparecidas en 2026, un aumento del 197&nbsp;%»</a></h3>
+        <p>Misma cifra y misma fuente (Medicina Legal). Al 10 de octubre, <b>1.574</b> seguían registradas como desaparecidas.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta">Infobae · 20 nov 2026 · Johan Manuel Largo</div>
+        <h3><a href="https://www.infobae.com/colombia/2026/11/20/bogota-reporto-989-menores-de-edad-desaparecidos-desde-enero-hasta-agosto-de-2026-cifra-aumento-87-frente-a-2025-alerto-concejal/" target="_blank" rel="noopener">«Bogotá reportó 989 menores de edad desaparecidos desde enero hasta agosto de 2026: cifra aumentó 87&nbsp;% frente a 2025»</a></h3>
+        <p>Cifra divulgada por un concejal de Bogotá a partir de un informe de Medicina Legal. Es la única de las tres notas que menciona la Alerta Rosa.</p>
+      </article>
+    </div>
+    <p class="news-note">Ninguna de las tres notas menciona que en abril de 2026 cambió la forma de registrar los casos. Lo evidencié con consultas sencillas: entendiendo cómo funciona el sistema de reporte de personas desaparecidas en Colombia y si había cambiado en 2026.</p>
+
+    <h3 class="sub">Verificación de la información de prensa con datos públicos</h3>
+    <p class="sub-lead">Contrasté cada cifra con el registro oficial publicado en el portal de Datos Abiertos de Colombia: <a href="https://www.datos.gov.co/Justicia-y-Derecho/Desaparecidos-en-Colombia-Hist-rico-septiembre-de-/8hqm-7fdt/about_data" target="_blank" rel="noopener">Desaparecidos en Colombia, histórico (datos.gov.co)</a>.</p>
+    <div class="verif">
+      <div class="figure figure-static" id="fig-verif"></div>
+      <table class="verif-table">
+        <thead><tr><th>Lo que dijo la prensa</th><th>Lo que encontré en los datos públicos</th></tr></thead>
+        <tbody>
+          <tr><td>Niñas y adolescentes, ene–sep: 887 → 2.634 (<b>+197&nbsp;%</b>)</td>
+              <td><span data-k="verificacion.ninas_ene_sep.y2025" data-fmt="int">972</span> → <span data-k="verificacion.ninas_ene_sep.y2026" data-fmt="int">2.670</span> (<b><span data-k="v.ninas_ene_sep">+175&nbsp;%</span></b>). <span class="ok">✓ El aumento de registros se confirma</span></td></tr>
+          <tr><td>Bogotá, menores de edad, ene–ago: 989 (<b>+87&nbsp;%</b>)</td>
+              <td><span data-k="verificacion.bogota_menores_ene_ago.y2025" data-fmt="int">529</span> → <span data-k="verificacion.bogota_menores_ene_ago.y2026" data-fmt="int">1.024</span> (<b><span data-k="v.bogota_menores_ene_ago">+94&nbsp;%</span></b>). <span class="ok">✓ Se confirma</span></td></tr>
+          <tr><td>¿Cuándo empezó el aumento?</td>
+              <td>Enero–abril: <span data-k="verificacion.ninas_ene_abr.y2025" data-fmt="int">420</span> → <span data-k="verificacion.ninas_ene_abr.y2026" data-fmt="int">475</span> (<b><span data-k="v.ninas_ene_abr">+13&nbsp;%</span></b>). Mayo–septiembre: <span data-k="verificacion.ninas_may_sep.y2025" data-fmt="int">552</span> → <span data-k="verificacion.ninas_may_sep.y2026" data-fmt="int">2.195</span> (<b><span data-k="v.ninas_may_sep">+298&nbsp;%</span></b>). <span class="warn">El salto empieza con la Alerta Rosa</span></td></tr>
+          <tr><td>¿Quién registra a las niñas?</td>
+              <td>ICBF <span data-k="verificacion.ninas_entidad.0.y2025" data-fmt="int">26</span> → <span data-k="verificacion.ninas_entidad.0.y2026" data-fmt="int">1.019</span>; Fiscalía (FGN) <span data-k="verificacion.ninas_entidad.1.y2025" data-fmt="int">70</span> → <span data-k="verificacion.ninas_entidad.1.y2026" data-fmt="int">954</span>; pero Medicina Legal <span data-k="verificacion.ninas_entidad.2.y2025" data-fmt="int">475</span> → <span data-k="verificacion.ninas_entidad.2.y2026" data-fmt="int">309</span> y CTI <span data-k="verificacion.ninas_entidad.3.y2025" data-fmt="int">305</span> → <span data-k="verificacion.ninas_entidad.3.y2026" data-fmt="int">170</span>. <span class="warn">El aumento entra por dos entidades</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="veredicto">
+      <h3>Primero, ¿qué es la Alerta Rosa?</h3>
+      <p>Según el <a href="https://www.minjusticia.gov.co/programas-co/justicia-transicional/Paginas/Alerta-Rosa.aspx" target="_blank" rel="noopener">Ministerio de Justicia y del Derecho</a>, es <em>«un instrumento nacional de articulación masiva e inmediata diseñado para localizar rápidamente a niñas, niños, adolescentes, jóvenes y mujeres en sus diversidades en situación de desaparición»</em>. Se puso en marcha el <a href="https://www.minjusticia.gov.co/Sala-de-prensa/Paginas/En-menos-de-tres-horas-se-activara-la-ALERTA-ROSA-para-buscar-a-personas-desaparecidas-en-Colombia.aspx" target="_blank" rel="noopener">29 de abril de 2026</a>, se inspira en la Alerta Amber (Estados Unidos) y en la Alerta Sofía (Argentina), se apoya en el Decreto 1428 de 2024 y articula a «más de 17 entidades». Su promesa central es activar la búsqueda <strong>en menos de 3 horas</strong> y terminar con el «vuelva en 72 horas».</p>
+
+      <h3>Lo que tenemos en los datos</h3>
+      <ul>
+        <li>La cifra de la prensa es real <strong>como conteo de registros</strong>: los datos públicos muestran el mismo orden de magnitud.</li>
+        <li>Antes de la Alerta Rosa (enero a abril), la variación frente a 2025 fue de apenas <strong>+13&nbsp;%</strong>. Después (mayo a septiembre), de <strong>+298&nbsp;%</strong>.</li>
+        <li>El aumento entra por el ICBF y la Fiscalía, justo las entidades que empezaron a reportar con el nuevo mecanismo. Medicina Legal y el CTI registraron <em>menos</em>.</li>
+        <li>Las diferencias con las cifras de prensa se explican por fechas de corte y fuentes distintas: los informes de Medicina Legal (SIRDEC) frente al registro consolidado de datos abiertos.</li>
+      </ul>
+      <p class="veredicto-final"><b>Mi veredicto:</b> no encontré evidencia estadística de que las desapariciones se hayan triplicado. Lo que creció fue la capacidad de registrarlas. Es una buena noticia a medias: ahora sabemos más, pero la información todavía no se maneja con el rigor que exige la gravedad del tema.</p>
+    </div>
+  </section>
+
+  <!-- LAS PERSONAS DETRÁS DE LAS CIFRAS -->
+  <section class="personas" id="personas" data-scene>
+    <div class="scene-num">Las personas detrás de las cifras</div>
+    <h2>Antes de hablar de porcentajes: ¿de quiénes estamos hablando?</h2>
+    <p class="intro">Antes de discutir tendencias quise mirar quiénes están en esos listados. Entre enero y septiembre de 2026 hay <strong><span data-k="personas.total" data-fmt="int">8.122</span> registros de desaparición</strong>. Cada uno es una persona: bebés, niñas, niños, adolescentes, adultos y adultos mayores. Y cada uno tiene una familia esperando.</p>
+    <div class="tiles" id="tiles-ciclo"></div>
+    <div class="personas-grid">
+      <div class="figure figure-static figure-tall" id="fig-piramide"></div>
+      <div class="personas-text">
+        <div class="estado-tiles">
+          <div><b class="hl-rosa" data-k="personas.estado.Desaparecido" data-fmt="int">4.884</b><span>siguen registradas como desaparecidas</span></div>
+          <div><b data-k="personas.estado.Aparecio vivo" data-fmt="int">2.991</b><span>aparecieron con vida</span></div>
+          <div><b data-k="personas.estado.Aparecio muerto" data-fmt="int">247</b><span>aparecieron sin vida</span></div>
+        </div>
+        <p>La pirámide muestra algo que los titulares no cuentan: el registro de 2026 se concentra en la <strong>adolescencia</strong>. Entre los 10 y los 17 años hay <strong>2.244 niñas y adolescentes</strong>, el doble que los niños de la misma edad (1.119). En la vida adulta la relación se invierte y predominan los hombres.</p>
+        <p>Y no son solo adolescentes: hay <strong>407 bebés de 0 a 4 años</strong> y cientos de adultos mayores que salieron de casa y no volvieron.</p>
+        <p class="muted">Son <em>registros</em>, no personas únicas: una misma persona puede aparecer más de una vez, y algunos casos ya resueltos pueden seguir sin actualizar. Los grupos de 15–17 y 18–19 años abarcan menos años que el resto, así que sus barras se comparan con cuidado. Aun así, ninguna de estas cifras debería leerse sin recordar que habla de alguien.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL QUIEBRE DE MAYO -->
+  <section id="quiebre" data-scene>
+    <div class="scene-head">
+      <h2>El quiebre de mayo de 2026</h2>
+      <p>Lo primero que hice fue mirar la serie completa. Una curva que dobla su altura en cuatro semanas rara vez es un fenómeno social. Casi siempre es un cambio en la forma de medir.</p>
+    </div>
+    <div class="scrolly" data-chart="timeline">
+      <div class="steps">
+        <div class="step" data-step="0"><div class="card">
+          <h3>Dos años de línea plana</h3>
+          <p>Entre enero de 2024 y abril de 2026, el registro nacional de personas desaparecidas osciló alrededor de <strong><span data-k="kpi.mensual_pre" data-fmt="int">525</span> casos al mes</strong>. Ningún mes superó los 610.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="card">
+          <h3>29 de abril de 2026: entra la Alerta Rosa</h3>
+          <p>El Ministerio de Justicia anuncia un mecanismo de <em>«activación masiva en menos de 3 horas»</em> para niñas, niños, adolescentes, jóvenes y mujeres. Se acaba el <em>«vuelva en 72 horas»</em>. Desde ese día, la curva cambia.</p>
+          <span class="big hl-rosa" data-k="kpi.variacion_pct" data-fmt="pct+">+126&nbsp;%</span>
+          <p class="muted">Promedio mensual después del 29 de abril, frente al de enero de 2024 a abril de 2026. Agosto de 2026 llegó a 1.339 registros.</p>
+        </div></div>
+        <div class="step" data-step="2"><div class="card">
+          <h3>¿Más violencia? Miré quién registra.</h3>
+          <p>Casi todo el salto entra por dos ventanillas: la <span class="hl-fgn">Fiscalía General de la Nación</span> y el <span class="hl-icbf">ICBF</span>.</p>
+          <p>Si se quitan esas dos, el resto de entidades <strong>bajó</strong>: de <span data-k="kpi.otras_pre" data-fmt="int">450</span> a <span data-k="kpi.otras_post" data-fmt="int">352</span> registros al mes (<span data-k="kpi.otras_var_pct" data-fmt="pct+">−22&nbsp;%</span>).</p>
+          <p class="muted">Si de verdad hubiera más hechos, el aumento se vería en todas las fuentes a la vez, también en Medicina Legal y en la Policía. No es lo que muestran los datos.</p>
+        </div></div>
+        <div class="step" data-step="3"><div class="card">
+          <h3>El grupo que empuja la curva</h3>
+          <p>Encontré un solo perfil que pasó de ~<span data-k="kpi.foco_pre_mes" data-fmt="int">6</span> a ~<strong class="hl-rosa"><span data-k="kpi.foco_post_mes" data-fmt="int">186</span> registros al mes</strong>:</p>
+          <ul class="profile">
+            <li><span>Sexo</span><span>Mujer</span></li>
+            <li><span>Edad</span><span>Menor de 18 años</span></li>
+            <li><span>Registra</span><span>Fiscalía (FGN) o ICBF</span></li>
+            <li><span>Estado</span><span>Desaparecida</span></li>
+            <li><span>Escolaridad</span><span>Sin escolaridad / sin información</span></li>
+            <li><span>Localidad</span><span>Sin información</span></li>
+          </ul>
+          <p class="muted" style="margin-top:12px">Son niñas que antes no llegaban al registro. Ese subregistro existía y la Alerta Rosa lo sacó a la luz.</p>
+        </div></div>
+      </div>
+      <div class="sticky"><div class="figure" id="fig-timeline"></div></div>
+    </div>
+  </section>
+
+  <!-- LAS CIFRAS CAMBIARON DE VENTANILLA -->
+  <section id="ventanilla" data-scene>
+    <div class="scene-head">
+      <h2>Las cifras cambiaron de ventanilla</h2>
+      <p>Cuando separé el registro por entidad vi algo que no esperaba: mientras dos entidades multiplicaron sus registros, otras los redujeron. Eso no lo explica más violencia; lo explica un sistema sin coordinación.</p>
+    </div>
+    <div class="scrolly" data-chart="slope">
+      <div class="steps">
+        <div class="step" data-step="0"><div class="card">
+          <h3>Registros al mes, antes y después</h3>
+          <p>El <span class="hl-icbf">ICBF</span> pasó de ~5 a ~317 registros mensuales: <strong>×67</strong>. La <span class="hl-fgn">Fiscalía General</span> pasó de ~70 a ~517: <strong>×7</strong>.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="card">
+          <h3>Y otras entidades registraron menos</h3>
+          <p><strong>Medicina Legal</strong> bajó de ~249 a ~165 al mes y el <strong>CTI de la Fiscalía</strong>, de ~140 a ~66.</p>
+          <p>Los casos no desaparecieron del país; cambió <em>quién los anota</em>. Cuando una misma desaparición puede entrar por varias puertas y no hay un identificador común, el total depende de la ventanilla y no de la realidad.</p>
+          <div class="pills">
+            <span class="pill">Mujeres: <b data-k="perfiles.mujer.pre.Mujer" data-fmt="pct">35,7&nbsp;%</b> → <b class="hl-rosa" data-k="perfiles.mujer.post.Mujer" data-fmt="pct">48,7&nbsp;%</b></span>
+            <span class="pill">Menores: <b data-k="perfiles.menor.pre.a) Menores de Edad (<18 años)" data-fmt="pct">32,2&nbsp;%</b> → <b class="hl-rosa" data-k="perfiles.menor.post.a) Menores de Edad (<18 años)" data-fmt="pct">56,8&nbsp;%</b></span>
+          </div>
+        </div></div>
+      </div>
+      <div class="sticky"><div class="figure" id="fig-slope"></div></div>
+    </div>
+  </section>
+
+  <!-- LA PROMESA DE LAS 3 HORAS -->
+  <section id="tres-horas" data-scene>
+    <div class="scene-head">
+      <h2>La promesa de las 3 horas frente a la realidad</h2>
+      <p>En una búsqueda, las primeras horas son las que más pesan. Entre la llamada (líneas 122, 123, 141, 155) y la activación efectiva de la alerta hay una brecha operativa. Quise saber cuánto mide.</p>
+    </div>
+    <div class="scrolly" data-chart="swarm">
+      <div class="steps">
+        <div class="step" data-step="0"><div class="card">
+          <h3>La promesa</h3>
+          <p>El mecanismo anuncia una <strong>activación masiva en menos de 3 horas</strong>. Cada punto es un caso hipotético. Si la promesa se cumpliera, todos quedarían a la izquierda de la <span class="hl-red">línea roja</span>.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="card">
+          <span class="badge ilus">Escenario ilustrativo</span>
+          <h3 style="margin-top:10px">Lo que observé en la práctica</h3>
+          <p>Al consultar la plataforma de la Alerta Rosa encontré escenarios en los que la activación de la búsqueda por parte de las diferentes entidades <strong>supera las 3 horas</strong>. La recepción, la verificación, el traslado entre entidades y la digitación manual empujan los casos hacia la derecha: 12 h, 24 h, 56 h o más.</p>
+          <p class="muted">Esta distribución es una simulación construida a partir de esa observación, no una medición. La siguiente tarjeta explica por qué no se puede medir con datos públicos.</p>
+        </div></div>
+        <div class="step" data-step="2"><div class="card">
+          <span class="badge dato">Dato observado</span>
+          <h3 style="margin-top:10px">La verdad incómoda: no se puede medir</h3>
+          <p>De los <strong><span data-k="anomalias.hora_cero" data-fmt="int">214.933</span></strong> registros con fecha válida, <strong>el 100&nbsp;% tiene hora 00:00</strong>. El registro público no guarda la hora del hecho, ni la de la denuncia, ni la de la activación.</p>
+          <p>Por eso la promesa de las 3 horas <span class="hl-red">no se puede auditar</span> con datos abiertos. Y lo que no se mide no se puede mejorar ni exigir.</p>
+        </div></div>
+      </div>
+      <div class="sticky"><div class="figure" id="fig-swarm"></div></div>
+    </div>
+  </section>
+
+  <!-- CALIDAD DE LOS DATOS -->
+  <section id="calidad" data-scene>
+    <div class="scene-head">
+      <h2>Revisé la calidad de los datos</h2>
+      <p>Si el formulario de captura permite campos vacíos o ambiguos, ningún sistema de búsqueda puede cruzar el caso con cuadrantes de policía ni con cámaras locales. Esto es lo que encontré campo por campo.</p>
+    </div>
+    <div class="scrolly" data-chart="heat">
+      <div class="steps">
+        <div class="step" data-step="0"><div class="card">
+          <h3>Tres campos vacíos en todas las entidades</h3>
+          <p>Desde el 29 de abril, ninguna entidad reporta <strong>hora</strong>, <strong>UPZ, barrio o cuadrante</strong>, ni <strong>localidad o comuna fuera de Bogotá</strong>. Medellín, Cali o Cúcuta aparecen como un punto sin interior.</p>
+          <p class="muted">Por eso «localidad: sin información» define al grupo que empuja la curva: no es un descuido caso por caso, es un vacío del diseño.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="card">
+          <h3>No sabemos qué pasó</h3>
+          <p>Entre el 86&nbsp;% y el 97&nbsp;% de los registros no dice si fue desaparición forzada, trata, reclutamiento o violencia intrafamiliar. Sin esa clasificación no se puede priorizar ningún caso.</p>
+        </div></div>
+        <div class="step" data-step="2"><div class="card">
+          <h3>Valores por defecto que se hacen pasar por datos</h3>
+          <p>«Sin escolaridad» pasó de <span data-k="perfiles.sin_escolaridad.pre.Sin escolaridad" data-fmt="pct">6,9&nbsp;%</span> a <strong><span data-k="perfiles.sin_escolaridad.post.Sin escolaridad" data-fmt="pct">31,3&nbsp;%</span></strong> de los registros, y llega al 46,5&nbsp;% en el ICBF, en su mayoría con niñas y adolescentes en edad escolar. Todo indica que es la opción preseleccionada del formulario.</p>
+          <div class="pills">
+            <span class="pill"><b data-k="anomalias.fecha_corrupta" data-fmt="int">125</b> registros con fecha corrupta (columnas corridas)</span>
+            <span class="pill">Día 1 del mes: <b data-k="anomalias.dia1_obs" data-fmt="int">2.489</b> casos frente a ~<b data-k="anomalias.dia1_esperado" data-fmt="int">1.535</b> esperados</span>
+            <span class="pill"><b data-k="anomalias.dane_nulo" data-fmt="int">1.782</b> sin código DANE de municipio</span>
+          </div>
+        </div></div>
+      </div>
+      <div class="sticky"><div class="figure" id="fig-heat"></div></div>
+    </div>
+  </section>
+
+  <!-- EL LABERINTO DE LOS SILOS -->
+  <section id="silos" data-scene>
+    <div class="scene-head">
+      <h2>El laberinto de los silos</h2>
+      <p>La Alerta Rosa articula «más de 17 entidades», pero cada una registra en su propia base: SPOA en lo judicial, SIM en el ICBF, SIRDEC en lo forense. No encontré una API abierta que las conecte.</p>
+    </div>
+    <div class="scrolly" data-chart="sankey">
+      <div class="steps">
+        <div class="step" data-step="0"><div class="card">
+          <h3>Muchas puertas de entrada, ninguna llave común</h3>
+          <p>Desde el 29 de abril, <strong><span data-k="kpi.post_n" data-fmt="int">6.045</span> registros</strong> entraron por <span data-k="meta.entidades_en_registro" data-fmt="int">13</span> entidades registradoras agrupadas en sistemas distintos. El flujo va del sistema a la entidad y de ahí al estado actual del caso.</p>
+          <p class="muted">La articulación entre entidades no puede depender de la digitación manual ni de portales aislados.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="card">
+          <h3>Se registra la entrada, no la salida</h3>
+          <p>El <strong class="hl-icbf"><span data-k="desaparecido_por_entidad.1.pct" data-fmt="pct">87,2&nbsp;%</span></strong> de los casos del ICBF sigue figurando como «desaparecido». En la Fiscalía, Medicina Legal y la Policía la cifra ronda el 50&nbsp;%.</p>
+          <p>Muchas niñas regresan a casa en horas o días, pero si nadie cierra el caso en el sistema, la cifra de «desaparecidas» crece sola. <strong>La falta de cierre infla la estadística</strong> y gasta recursos de búsqueda en casos ya resueltos.</p>
+        </div></div>
+        <div class="step" data-step="2"><div class="card">
+          <h3>La misma persona, dos veces</h3>
+          <p>Desde 2024 encontré <strong><span data-k="anomalias.dup_grupos" data-fmt="int">197</span> coincidencias</strong> de mismo día, mismo municipio, mismo sexo, mismo rango de edad y misma escolaridad, registradas por <em>entidades distintas</em>. Suman <span data-k="anomalias.dup_registros" data-fmt="int">432</span> registros.</p>
+          <p class="muted">No todas son duplicados, pero sin un identificador común nadie puede saber cuáles sí lo son.</p>
+        </div></div>
+      </div>
+      <div class="sticky"><div class="figure" id="fig-sankey"></div></div>
+    </div>
+  </section>
+
+  <!-- COMPROMISOS VS. VERIFICACIÓN -->
+  <section class="compromisos" id="compromisos" data-scene>
+    <div class="scene-num">Rendición de cuentas</div>
+    <h2>Lo anunciado frente a lo que se puede verificar</h2>
+    <p>Puse cada compromiso público de la Alerta Rosa frente a lo que muestra el registro abierto de desaparecidos. Lo que no se puede verificar tampoco se puede exigir.</p>
+    <table class="scorecard">
+      <thead><tr><th>Compromiso anunciado</th><th>Lo que muestran los datos</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>«Activación masiva en menos de 3 horas»<small>Minjusticia · página Alerta Rosa</small></td>
+          <td>El <b>100&nbsp;%</b> de los <span data-k="anomalias.hora_cero" data-fmt="int">214.933</span> registros con fecha válida tiene hora 00:00, y no se publica la hora de la denuncia ni la de la activación. Además, en la plataforma de la Alerta Rosa observé escenarios en los que la activación por parte de las entidades supera las 3 horas.</td>
+          <td><span class="estado nv">No verificable con datos abiertos</span></td>
+        </tr>
+        <tr>
+          <td>«Articulación masiva e inmediata» de «más de 17 entidades»<small>Minjusticia · comunicado del 29 abr 2026</small></td>
+          <td><b>13 entidades</b> registran en bases separadas (SPOA, SIM, SIRDEC) sin un identificador común. Hay <b>197 coincidencias</b> entre entidades distintas que podrían ser la misma persona, y los registros se trasladan de una entidad a otra (Medicina Legal −34&nbsp;%, CTI −52&nbsp;%).</td>
+          <td><span class="estado no">No se cumple</span></td>
+        </tr>
+        <tr>
+          <td>Enfoque «de género, diferencial, étnico e interseccional»<small>Minjusticia · página Alerta Rosa</small></td>
+          <td>La identidad de género falta en el <b>78&nbsp;% al 99&nbsp;%</b> de los registros, según la entidad. Entre el <b>86&nbsp;% y el 97&nbsp;%</b> no dice si fue violencia de género, trata, reclutamiento o desaparición forzada.</td>
+          <td><span class="estado no">No se cumple</span></td>
+        </tr>
+        <tr>
+          <td>«Localizar rápidamente» a niñas, niños, adolescentes, jóvenes y mujeres<small>Minjusticia · página Alerta Rosa</small></td>
+          <td>Fuera de Bogotá, el <b>100&nbsp;%</b> de los registros carece de localidad o comuna, y <b>ninguno</b> tiene UPZ, barrio o cuadrante. Sin ubicación precisa no se puede cruzar el caso con cámaras ni con el cuadrante de policía.</td>
+          <td><span class="estado no">No se cumple</span></td>
+        </tr>
+        <tr>
+          <td>Seguimiento hasta la localización<small>Condición necesaria para medir resultados</small></td>
+          <td>El <b><span data-k="desaparecido_por_entidad.1.pct" data-fmt="pct">87,2&nbsp;%</span></b> de los casos registrados por el ICBF desde el 29 de abril sigue como «desaparecido». No se publica la fecha de hallazgo ni la de cierre, así que no se sabe si siguen abiertos o si nadie los actualizó.</td>
+          <td><span class="estado nv">No verificable</span></td>
+        </tr>
+        <tr>
+          <td>Acabar con el «vuelva en 72 horas»<small>Minjusticia · comunicado del 29 abr 2026</small></td>
+          <td>El registro sí capta más casos: <b>+126&nbsp;%</b> en el promedio mensual, y el grupo de niñas menores de edad se multiplicó <b>×31</b>. El subregistro histórico se está haciendo visible.</td>
+          <td><span class="estado si">Avance</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="nota-legal">Las frases entre comillas vienen de la página oficial de Alerta Rosa del Ministerio de Justicia y del Derecho y de su comunicado del 29 de abril de 2026. La evaluación con datos se limita a lo que se puede comprobar con el registro abierto de datos.gov.co (corte: 30 de septiembre de 2026).</p>
+  </section>
+
+  <!-- LA PROPUESTA TÉCNICA -->
+  <section id="propuesta" data-scene>
+    <div class="scene-head">
+      <h2>Mi propuesta técnica: acotar la búsqueda</h2>
+      <p>Creo que gran parte del problema se resuelve en el origen del dato: en el formulario de la primera entidad que recibe el reporte. Un validador ahí reduce el área y la ventana de búsqueda sin exponer datos sensibles. Pruébalo.</p>
+    </div>
+    <div class="sim-wrap">
+      <div class="sim" id="simulador">
+        <div class="sim-controls">
+          <div class="ctrl">
+            <h4>1 · Geolocalización validada</h4>
+            <p>Obliga a elegir la unidad territorial desde un catálogo oficial (DANE / IDECA), sin texto libre.</p>
+            <div class="seg" role="group" aria-label="Nivel geográfico">
+              <button type="button" data-geo="muni" aria-pressed="true">Municipio</button>
+              <button type="button" data-geo="loc" aria-pressed="false">Localidad</button>
+              <button type="button" data-geo="upz" aria-pressed="false">UPZ</button>
+            </div>
+          </div>
+          <div class="ctrl">
+            <label class="switch"><input type="checkbox" id="sw-time"><span class="track"></span><span><b>2 · Validación de hora</b></span></label>
+            <p style="margin-top:8px">Hora del hecho obligatoria, sin 00:00 por defecto, y control de que la activación no sea anterior a la desaparición.</p>
+          </div>
+          <div class="ctrl">
+            <label class="switch"><input type="checkbox" id="sw-link"><span class="track"></span><span><b>3 · Cruce probabilístico de registros</b></span></label>
+            <p style="margin-top:8px">Une los registros de distintas entidades con una huella cifrada (hash con sal), sin compartir nombre ni documento.</p>
+            <div class="hash" id="hash-demo" aria-live="polite"></div>
+          </div>
+        </div>
+        <div>
+          <div class="sim-stage" id="sim-stage"></div>
+          <div class="sim-kpis">
+            <div><b id="k-area">380 km²</b><span>Área de búsqueda</span></div>
+            <div><b id="k-time">24 h</b><span>Ventana temporal</span></div>
+            <div><b id="k-idx" class="hl-rosa">100</b><span>Índice de esfuerzo (área × horas, base 100)</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="font-size:14px;margin-top:14px">Simulación ilustrativa sobre una ciudad esquemática de ~380 km² de suelo urbano (orden de magnitud de Bogotá) con 19 localidades urbanas y ~112 UPZ. El índice compara esfuerzo relativo, no tiempos reales de hallazgo.</p>
+    </div>
+  </section>
+
+  <!-- CONCLUSIONES -->
+  <section class="close" id="conclusiones" data-scene>
+    <div class="scene-num">Conclusiones</div>
+    <h2>Se dio un paso importante. Falta el rigor que exige la gravedad del tema.</h2>
+    <p>Empecé este análisis con una duda sobre una cifra y terminé con cuatro certezas. Ninguna resta gravedad a lo que viven las familias; al contrario, todas apuntan a que la información sobre estas personas merece más cuidado del que hoy recibe.</p>
+
+    <div class="findings">
+      <article class="finding accent">
+        <div class="n">Lo que avanzó</div>
+        <h3>Un paso importante para encontrar a las personas desaparecidas</h3>
+        <p>La Alerta Rosa hizo visible un subregistro histórico: el registro creció un 126&nbsp;% y el de niñas menores de edad se multiplicó por 31. Que el resto de entidades bajara un 22&nbsp;% confirma que no es una ola de violencia: es visibilidad.</p>
+      </article>
+      <article class="finding">
+        <div class="n">Lo que falta · 1</div>
+        <h3>Más rigor en el manejo de la información</h3>
+        <p>0&nbsp;% de registros con hora real, 0&nbsp;% con UPZ o cuadrante, entre 86&nbsp;% y 97&nbsp;% sin clasificación del hecho, «sin escolaridad» marcado por defecto y un 87&nbsp;% de casos del ICBF sin cierre. Así no se puede buscar bien.</p>
+      </article>
+      <article class="finding">
+        <div class="n">Lo que falta · 2</div>
+        <h3>Más rigor de la prensa sobre el contexto</h3>
+        <p>Tres medios publicaron aumentos del 197&nbsp;% y del 87&nbsp;% sin mencionar que en abril cambió la forma de registrar los casos. La cifra es cierta; la lectura, no. Un titular así genera alarma y desvía el debate de lo que de verdad hay que corregir.</p>
+      </article>
+      <article class="finding">
+        <div class="n">Lo que falta · 3</div>
+        <h3>Más control y articulación del Gobierno</h3>
+        <p>Trece entidades registran sin una llave común, las cifras migran de una a otra y hay 197 posibles duplicados. En la plataforma de la Alerta Rosa observé activaciones que superan las 3 horas, un plazo que el dato público no permite auditar.</p>
+      </article>
+    </div>
+
+    <h3 style="font-size:24px;margin:50px 0 16px">Lo que propongo</h3>
+    <ol class="recs">
+      <li><div><b>Validador en origen</b>Un formulario único con catálogos DANE / IDECA hasta UPZ o comuna, hora obligatoria y reglas de consistencia (activación ≥ desaparición, sin valores por defecto).</div></li>
+      <li><div><b>Identificador común y cruce probabilístico</b>Una huella cifrada compartida entre SPOA, SIM, SIRDEC y la Policía, para deduplicar sin exponer datos personales.</div></li>
+      <li><div><b>API abierta de interoperabilidad</b>Intercambio en tiempo real entre las más de 17 entidades, en lugar de digitación manual y portales aislados.</div></li>
+      <li><div><b>Circuito de cierre obligatorio</b>Que cada «apareció con vida» cierre el caso en todas las bases en menos de 24 horas.</div></li>
+      <li><div><b>Métricas públicas de latencia</b>Publicar, anonimizadas, las horas de denuncia y de activación, para que cualquier ciudadano pueda auditar la promesa de las 3 horas.</div></li>
+      <li><div><b>Contexto en las cifras oficiales y de prensa</b>Que todo reporte de tendencia aclare los cambios de registro, como la entrada de la Alerta Rosa, antes de hablar de aumentos.</div></li>
+    </ol>
+  </section>
+
+  <!-- FUENTES Y TRANSPARENCIA -->
+  <section class="method" id="fuentes" data-scene>
+    <div class="scene-num">Fuentes y transparencia</div>
+    <h2 class="method-h">De dónde sale cada cifra</h2>
+
+    <div class="disclosure">
+      <h3>Uso de inteligencia artificial</h3>
+      <p>Esta visualización se desarrolló con apoyo de herramientas de inteligencia artificial para programar los gráficos, procesar los datos y redactar borradores de los textos. <b>Las preguntas de investigación, el análisis, la verificación de cada cifra, los hallazgos y las conclusiones partieron del control, la decisión y la supervisión humana.</b> Todas las cifras se pueden reproducir con los datos abiertos y los scripts del proyecto.</p>
+    </div>
+
+    <div class="src-grid">
+      <div class="src">
+        <h3>1 · Datos abiertos</h3>
+        <ul>
+          <li><a href="https://www.datos.gov.co/Justicia-y-Derecho/Desaparecidos-en-Colombia-Hist-rico-septiembre-de-/8hqm-7fdt/about_data" target="_blank" rel="noopener">Desaparecidos en Colombia, histórico</a>. Portal de Datos Abiertos de Colombia (datos.gov.co), conjunto <code>8hqm-7fdt</code>.</li>
+          <li><span data-k="meta.registros" data-fmt="int">215.058</span> registros, con el último hecho registrado el <span data-k="meta.ultimo_dato">2026-09-30</span>. Descarga por la API SODA.</li>
+          <li>Cada fila es un <em>registro</em> hecho por una entidad, no necesariamente una persona única.</li>
+        </ul>
+      </div>
+      <div class="src">
+        <h3>2 · Fuentes institucionales: Alerta Rosa</h3>
+        <ul>
+          <li><a href="https://www.minjusticia.gov.co/programas-co/justicia-transicional/Paginas/Alerta-Rosa.aspx" target="_blank" rel="noopener">Ministerio de Justicia y del Derecho, página de la Alerta Rosa</a>.</li>
+          <li><a href="https://www.minjusticia.gov.co/Sala-de-prensa/Paginas/En-menos-de-tres-horas-se-activara-la-ALERTA-ROSA-para-buscar-a-personas-desaparecidas-en-Colombia.aspx" target="_blank" rel="noopener">Comunicado del 29 de abril de 2026</a>: «más de 17 entidades», activación «en menos de 3 horas» y referencia al Decreto 1428 de 2024.</li>
+          <li>No fue posible consultar el protocolo de actuación de la Fiscalía: el enlace publicado devolvió error 404.</li>
+        </ul>
+      </div>
+      <div class="src">
+        <h3>3 · Fuentes periodísticas que motivaron el análisis</h3>
+        <ul>
+          <li>Agencia de Periodismo Investigativo (API), 25 nov 2026: <a href="https://www.agenciapi.co/noticia/de-memoria/desapariciones-de-ninas-y-adolescentes-en-colombia-aumentaron-un-197-en-2026" target="_blank" rel="noopener">«Desapariciones de niñas y adolescentes en Colombia aumentaron un 197&nbsp;% en 2026»</a>.</li>
+          <li>Crónica del Quindío (EFE), 25 nov 2026: <a href="https://cronicadelquindio.com/actualidad/colombia/colombia-registra-2-634-ninas-desaparecidas-en-2026-un-aumento-del-197/" target="_blank" rel="noopener">«Colombia registra 2.634 niñas desaparecidas en 2026, un aumento del 197&nbsp;%»</a>.</li>
+          <li>Infobae, 20 nov 2026: <a href="https://www.infobae.com/colombia/2026/11/20/bogota-reporto-989-menores-de-edad-desaparecidos-desde-enero-hasta-agosto-de-2026-cifra-aumento-87-frente-a-2025-alerto-concejal/" target="_blank" rel="noopener">«Bogotá reportó 989 menores de edad desaparecidos desde enero hasta agosto de 2026»</a>.</li>
+        </ul>
+      </div>
+      <div class="src">
+        <h3>4 · Consideraciones éticas</h3>
+        <ul>
+          <li>Solo publico datos agregados. Ningún registro individual se muestra ni se puede reconstruir.</li>
+          <li>Los casos, identificadores y huellas del simulador y de la sección de las 3 horas son <b>ficticios e ilustrativos</b>.</li>
+          <li>Señalar fallas de registro no resta gravedad a ningún caso: cada registro es una persona buscada por su familia.</li>
+          <li>Mis críticas se dirigen al sistema de información y a su control, no a las personas que lo operan.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Metodología</h3>
+    <ul>
+      <li><b>Niñas y adolescentes:</b> registros con sexo «Mujer» y grupo «Menores de Edad (&lt;18 años)», para hacerlos comparables con las notas de prensa.</li>
+      <li><b>Las personas detrás de las cifras:</b> todos los registros con fecha de desaparición entre el 1 de enero y el 30 de septiembre de 2026, por grupo de edad, sexo y estado actual.</li>
+      <li><b>Corte:</b> «antes» va del 1 de enero de 2024 al 28 de abril de 2026 (<span data-k="meta.dias_pre">849</span> días); «después» va del 29 de abril al 30 de septiembre de 2026 (<span data-k="meta.dias_post">155</span> días). Los promedios mensuales se normalizan por días.</li>
+      <li><b>La promesa de las 3 horas:</b> la distribución de tiempos es <b>ilustrativa</b>. El dataset no contiene horas de denuncia ni de activación.</li>
+      <li><b>Posibles duplicados:</b> registros de distintas entidades que coinciden en fecha, municipio, sexo, grupo quinquenal de edad y escolaridad. Es un indicio, no una confirmación.</li>
+      <li><b>Asociación de sistemas</b> (SPOA, SIM, SIRDEC): agrupación por sector de la entidad registradora, con fines explicativos.</li>
+      <li>Los meses recientes pueden cambiar por registros tardíos; las cifras corresponden a la versión descargada.</li>
+      <li><b>Diferencias con la prensa:</b> las notas citan informes de Medicina Legal (SIRDEC) con otras fechas de corte; aquí uso el registro consolidado publicado en datos abiertos.</li>
+      <li><b>Reproducibilidad:</b> <code>src/extraer_datos.py</code> descarga los datos y <code>src/exportar_story.py</code> calcula todas las cifras de esta página. El código está en <a href="https://github.com/jvelascop-eng/disappearance_colombia" target="_blank" rel="noopener">GitHub</a>.</li>
+    </ul>
+    <details><summary>Tabla: registros mensuales 2024 – 2026</summary><div id="tbl-mensual"></div></details>
+    <details><summary>Tabla: registros al mes por entidad, antes y después</summary><div id="tbl-ent"></div></details>
+
+    <div class="autor" id="autor">
+      <div class="autor-txt">
+        <div class="scene-num">Autoría</div>
+        <h3>Juan Sebastián Velasco</h3>
+        <p>Hice este análisis por iniciativa propia, como ejercicio ciudadano de verificación con datos públicos. Si encuentras un error, tienes información que complemente estos hallazgos o trabajas en alguna de las entidades mencionadas, me encantaría conversar.</p>
+      </div>
+      <div class="autor-links">
+        <a href="https://www.linkedin.com/in/juan-sebastian-velasco-p" target="_blank" rel="noopener author">LinkedIn · juan-sebastian-velasco-p</a>
+        <a href="mailto:jvelascoing@gmail.com?subject=Alerta%20Rosa%20%C2%B7%20historia%20de%20datos">jvelascoing@gmail.com</a>
+        <a href="https://github.com/jvelascop-eng/disappearance_colombia" target="_blank" rel="noopener">Código y datos en GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Autor: <a href="https://www.linkedin.com/in/juan-sebastian-velasco-p" target="_blank" rel="noopener author">Juan Sebastián Velasco</a> · <a href="mailto:jvelascoing@gmail.com">jvelascoing@gmail.com</a><br>
+    Historia de datos sobre los registros abiertos de desaparición en Colombia · Datos agregados y anonimizados · 2026<br>
+    Visualización desarrollada con apoyo de inteligencia artificial · El análisis y los insights partieron del control, la decisión y la supervisión humana · <a href="#fuentes">Fuentes</a>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="status"></div>
+
+  <script src="js/vendor/d3.min.js"></script>
+  <script src="js/vendor/d3-sankey.min.js"></script>
+  <script src="data/story.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
